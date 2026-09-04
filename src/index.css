@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smart Civic App Design System - Indian Government Inspired */
+
+@layer base {
+  :root {
+    /* Core Brand Colors - Indian Flag Inspired */
+    --background: 0 0% 100%;
+    --foreground: 220 15% 15%;
+
+    /* Indian Flag Color Palette */
+    --saffron: 25 95% 58%;
+    --saffron-light: 25 95% 68%;
+    --saffron-dark: 25 95% 48%;
+    
+    --civic-green: 120 60% 35%;
+    --civic-green-light: 120 60% 45%;
+    --civic-green-dark: 120 60% 25%;
+    
+    --navy-blue: 220 85% 25%;
+    --navy-blue-light: 220 85% 35%;
+    --navy-blue-dark: 220 85% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 15%;
+
+    /* Primary using Navy Blue */
+    --primary: 220 85% 25%;
+    --primary-foreground: 0 0% 98%;
+
+    /* Secondary using Saffron */
+    --secondary: 25 95% 58%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Success using Civic Green */
+    --success: 120 60% 35%;
+    --success-foreground: 0 0% 100%;
+
+    --muted: 220 15% 96%;
+    --muted-foreground: 220 15% 45%;
+
+    --accent: 220 85% 95%;
+    --accent-foreground: 220 85% 25%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 15% 90%;
+    --input: 220 15% 96%;
+    --ring: 220 85% 25%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--saffron)) 0%, hsl(var(--civic-green)) 100%);
+    --gradient-civic: linear-gradient(135deg, hsl(var(--navy-blue)) 0%, hsl(var(--civic-green)) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--muted)) 100%);
+
+    /* Shadows */
+    --shadow-civic: 0 10px 25px -5px hsl(var(--navy-blue) / 0.1);
+    --shadow-chat: 0 20px 40px -10px hsl(var(--navy-blue) / 0.15);
+    --shadow-hero: 0 25px 50px -12px hsl(var(--saffron) / 0.25);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .dark {
+    --background: 220 25% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 220 25% 10%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 220 25% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 220 85% 65%;
+    --primary-foreground: 220 25% 8%;
+
+    --secondary: 25 95% 65%;
+    --secondary-foreground: 220 25% 8%;
+
+    --success: 120 60% 55%;
+    --success-foreground: 220 25% 8%;
+
+    --muted: 220 25% 15%;
+    --muted-foreground: 220 15% 65%;
+
+    --accent: 220 25% 15%;
+    --accent-foreground: 0 0% 95%;
+
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 220 25% 8%;
+
+    --border: 220 25% 20%;
+    --input: 220 25% 15%;
+    --ring: 220 85% 65%;
+
+    /* Dark mode gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--saffron)) 0%, hsl(var(--civic-green)) 100%);
+    --gradient-civic: linear-gradient(135deg, hsl(var(--navy-blue-light)) 0%, hsl(var(--civic-green)) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--muted)) 100%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary));
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--navy-blue-dark));
+  }
+}
+
+@layer components {
+  /* Chat bubble animations */
+  .chat-bubble {
+    @apply transition-all duration-300 ease-out;
+    animation: fadeInUp 0.3s ease-out;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Floating animation */
+  .float-animation {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  /* Pulse animation for AI button */
+  .pulse-civic {
+    animation: pulse-civic 2s infinite;
+  }
+
+  @keyframes pulse-civic {
+    0% {
+      box-shadow: 0 0 0 0 hsl(var(--saffron) / 0.7);
+    }
+    70% {
+      box-shadow: 0 0 0 10px hsl(var(--saffron) / 0);
+    }
+    100% {
+      box-shadow: 0 0 0 0 hsl(var(--saffron) / 0);
+    }
+  }
+}

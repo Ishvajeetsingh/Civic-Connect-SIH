@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "CivicVoice Mobile",
+    "slug": "civicvoice-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow CivicVoice to access your camera to capture photos for issue reporting."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow CivicVoice to access your microphone for voice reporting."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationForegroundPermission": "Allow CivicVoice to use your location to report issues accurately.",
+          "locationBackgroundPermission": "Allow CivicVoice to use your location in the background for better issue tracking."
+        }
+      ]
+    ]
+  }
+}

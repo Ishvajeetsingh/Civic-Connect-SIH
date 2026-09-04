@@ -1,0 +1,52 @@
+{
+  "app": {
+    "name": "CivicVoice",
+    "tagline": "Your Voice, Your Power"
+  },
+  "navigation": {
+    "home": "Home",
+    "chat": "Chat",
+    "reports": "Reports",
+    "profile": "Profile"
+  },
+  "home": {
+    "welcome": "Welcome to CivicVoice",
+    "subtitle": "Report civic issues with AI assistance",
+    "getStarted": "Get Started",
+    "downloadApp": "Download App",
+    "startOnWeb": "Start on Web"
+  },
+  "features": {
+    "aiAssistant": "AI Chat Assistant",
+    "aiAssistantDesc": "Speak or type - get instant help in your language",
+    "voiceReporting": "Voice Reporting",
+    "voiceReportingDesc": "Just speak to report your issue",
+    "multiLanguage": "12+ Languages",
+    "multiLanguageDesc": "Use the service in your native language",
+    "mobileFirst": "Mobile First",
+    "mobileFirstDesc": "Works anywhere, anytime - even offline",
+    "community": "Community Power",
+    "communityDesc": "See nearby issues and collaborate",
+    "secure": "Safe and Private",
+    "secureDesc": "Your information stays completely secure"
+  },
+  "chat": {
+    "title": "Civic AI Assistant",
+    "subtitle": "Available in 12 languages",
+    "placeholder": "Type your issue or speak...",
+    "send": "Send",
+    "recording": "Recording...",
+    "initialMessage": "Hello! I'm your civic assistant. What issue would you like to report? You can speak in Hindi, English, or your preferred language."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "ok": "OK"
+  }
+}

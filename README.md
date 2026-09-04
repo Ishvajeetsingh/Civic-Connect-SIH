@@ -1,73 +1,98 @@
-# Welcome to your Lovable project
+# Civic Connect
 
-## Project info
+Civic Connect is a multilingual civic engagement and issue-reporting platform developed as a team project for the Smart India Hackathon (SIH).
 
-**URL**: https://lovable.dev/projects/888dccbf-d2d5-4312-a62f-435f5234f6ba
+The platform helps citizens report civic issues, track complaints, interact with communities, and access civic services through mobile and web interfaces.
 
-## How can I edit this code?
+## Key Features
 
-There are several ways of editing your application.
+- Civic issue reporting and tracking
+- AI-assisted report classification
+- Multilingual support for Indian languages
+- User authentication and profile management
+- Community interaction
+- Location and map-based functionality
+- Camera and media support for issue reporting
+- Report history and status management
+- Offline storage and synchronization
+- AI-assisted report processing and routing
 
-**Use Lovable**
+## Project Structure
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/888dccbf-d2d5-4312-a62f-435f5234f6ba) and start prompting.
+```text
+Civic-Connect-SIH/
+|-- backend/             Express.js and MongoDB backend API
+|-- CivicVoiceMobile/    Main React Native / Expo mobile application
+|-- mobile/              Earlier mobile client implementation
+|-- src/                 React / Vite web interface
+|-- public/              Web assets
+|-- scripts/             Development and testing utilities
+`-- tests/               Integration tests
+```
 
-Changes made via Lovable will be committed automatically to this repo.
+## Tech Stack
 
-**Use your preferred IDE**
+### Mobile
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- React Native
+- Expo
+- TypeScript
+- React Navigation
+- i18next
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Web
 
-Follow these steps:
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Backend
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- Socket.IO
 
-# Step 3: Install the necessary dependencies.
-npm i
+### Integrations
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+- Google Gemini
+- Cloudinary
+- Firebase
+- Redis
+
+## Multilingual Support
+
+The mobile application contains localization resources for English, Hindi, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu, and Assamese.
+
+## Local Development
+
+### Web Application
+
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+### Backend
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+cd backend
+npm install
+npm start
+```
 
-**Use GitHub Codespaces**
+### Mobile Application
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```bash
+cd CivicVoiceMobile
+npm install
+npx expo start
+```
 
-## What technologies are used for this project?
+## Hackathon
 
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/888dccbf-d2d5-4312-a62f-435f5234f6ba) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Developed as a team project for the Smart India Hackathon (SIH).
